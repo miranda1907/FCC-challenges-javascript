@@ -89,3 +89,5 @@ function buildSummary(id) {
   Current Gallery: ${currentLocation.gallery}
   On Display: ${artifact.onDisplay}`  
 }
+
+console.log(buildSummary(101))
